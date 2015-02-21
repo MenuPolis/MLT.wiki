@@ -23,3 +23,11 @@ In a nutshell:
 * FP + TN (or <math>N</math>) are the ''negative'' examples
 
 [http://en.wikipedia.org/wiki/Type_I_and_type_II_errors Type I and Type II Errors - Wikipedia]
+
+= Cheat-sheet =
+
+[[http://deeplearning4j.org/img/ml_evaluation_summary.png|caption]]
+
+= Further reading =
+
+[http://www.nr.com/CS395T/lectures2008/17-ROCPrecisionRecall.pdf Evaluation Metrics Tutorial]
