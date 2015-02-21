@@ -20,8 +20,6 @@
 ##* [[ROC-Curve|ROC Curve]]
 ##* [[PR-Curve|PR Curve]]
 ##* [[F1-Score|F1 Score]]
-## [[Speed-Improvements|Speed Improvements]]
-##* [[Pruning|Pruning]]
 ## [[Convex-Solvers|Convex Solvers]]
 ##* [[Gradient-Descent|Gradient Descent]]
 ##* [[Genetic-Algorithms|Genetic Algorithms]]
