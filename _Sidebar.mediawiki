@@ -46,7 +46,6 @@
 ##* [[Confusion-Matrix|Confusion Matrix]]
 ##* [[Accuracy-and-Error-Rate|Accuracy and Error Rate]]
 ##* [[ROC-Curve|ROC Curve]]
-##* [[Precision-and-Recall|Precision and Recall]]
 ##* [[PR-Curve|PR Curve]]
 ##* [[F1-Score|F1 Score]]
 ## [[Speed-Improvements|Speed Improvements]]
