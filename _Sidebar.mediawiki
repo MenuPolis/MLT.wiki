@@ -1,6 +1,5 @@
-[[Home|Home]]
-
-[[Notation|Notation]]
+*[[Home|Home]]
+*[[Notation|Notation]]
 # [[Introduction|Introduction]]
 # Machine Learning
 ## [[Regression|Regression]]
