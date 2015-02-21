@@ -16,7 +16,7 @@ For a quick overview on the contents of this tutorial, check out this [https://d
 # [[Neural_Networks|Neural Networks]]
 
 
-'''Deep Learning'''
+'''Deep Learning Algorithms'''
 
 # [[Basic_Neural_Networks|Basic Neural Networks]]
 # [[Multilayer_Neural_Networks|Multilayer Neural Networks]]
