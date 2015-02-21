@@ -1,45 +1,3 @@
-= About this Tutorial =
-
-This is supposed to be a very practical tutorial. Once finished, it should allow you to code and play with these algorithms in a record time. Anyone can edit this wiki's content, but it would be appreciated to keep in mind a few design paradigms:
-* The audience is assumed to have a basic knowledge of ''math'' (''matrix algebra'') and ''programming'' (''Python, C++, Java...''), so basic explanations have to be made.
-* Not everything has to be covered, but it should be linked to ''further reading'' material instead.
-* The outline of every page has to be easily browsable.
-* The different wiki pages have to be linked in a way that different users with different interests should get what they were looking for as fast as possible.
-* Whenever a technical term is used, that might need extra explanation, a link to its Wikipedia page should be provided.
-* This is supposed to be a practical tutorial, so focus should be put into algorithms more than technical terms' definitions.
-* Code snippets should be present for every algorithm.
-
-
-= What is Machine Learning? =
-
-Technological advancements allow us now to create more and more ''Intelligent'' machines. The term ''[http://en.wikipedia.org/wiki/Artificial_intelligence Artificial Intelligence]'' is not used as much because our perception of whether an algorithm is ''intelligent'' or not changes every year. For example, winning a chess game against one of the world's masters was considered intelligent, until a number of computational techniques were developed and IBM's [http://en.wikipedia.org/wiki/Watson_%28computer%29 Watson] was capable of winning Kasparov in 1997, thus beating human performance in a very specific field. In 2008, an upgraded version of ''Watson'' was able to win the [http://en.wikipedia.org/wiki/Jeopardy! Jeopardy] TV game. More recently, [http://en.wikipedia.org/wiki/Deep_learning Deep Learning] techniques have been reported [need link] to outperform humans in [http://en.wikipedia.org/wiki/Outline_of_object_recognition Object Recognition] tasks. Once we understand these techniques, we don't consider them ''intelligent'' anymore, because we know a ''human'' is capable of much more, and these Machine Learning algorithms only work for specific tasks in narrow fields.
-
-[http://en.wikipedia.org/wiki/Machine_learning Machine Learning] (ML) is the technological branch that creates '''computer software programs''' that '''learn from examples'''. The traditional [http://en.wikipedia.org/wiki/Programming_paradigm programming language paradigms] force programmers to anticipate all possible situations the ''algorithm'' is going to face. The more advanced [http://en.wikipedia.org/wiki/Procedural_programming procedural languages] start integrating some ''smarter'' routine/procedue schedulers, allowing programs to '''adapt''' to new situations. Machine Learning techniques additionally allow for an algorithm to '''improve performance''' with experience, like a kid going to school would. [http://en.wikipedia.org/wiki/Data_science Data scientists'] main concern will be if their Machine Learning Algorithm '''generalizes''' properly.
-
-In a very twisted way, ''computational Machine Learning'' labs are analogous to ''microbiology'' labs in the sense that algorithms (or microorganisms) cannot be tested right away, they need to ''grow'' in performance. The serum that ''microbiologists'' feed to their specimens to grow, is analogous to the ''data'' that ''computer scientists'' feed to their ''Machine Learning Algorithms'' to ''learn''. In both cases, patience is needed to wait for the results. Data Scientists will iterate through a few steps:
-# Design
-# Train (Learning)
-# Test (need to re-design?)
-# Deploy (put in production)
-
-'''Data Mining''' will typically deploy a performant algorithm after testing thus doing step 1-2-3 and then deploying/using the algorithm (4), while '''Robotics''' might embody (deploy) the Machine Learning Algorithm and let it learn continuously, which means doing step 1, then putting it into a robot, and then let it do steps 2 and 3. Both technology branches make use of Machine Learning algorithms.
-
-You might have seen how Google or Honda publish their algorithms in scientific publications, and wondered if they were giving away Intellectual Property. They are, but their competitive advantage lies with their '''datasets''', not so much in the ''algorithm''. The same way as going to a good school is important for the future success of a kid, having a ''better'' dataset makes a big difference. The value of a dataset is measured in completeness, so in general terms, the bigger the dataset the better the algorithm will generalize.
-
-Most of the time, we will be having a number of elements common to any learning problem:
-
-* '''Objective''', which is the outcome we expect to get from the model, like ''segmentation'', ''prediction'', etc. It is tightly related with the ''cost function'' or ''error function'' that we want to optimize.
-* '''Model''', or also understood as the overall algorithmic/mathematical ''approach'' that we code.
-* '''Learning''', which is the way the optimized weight values are found.
-
-
-
-= What is Deep Learning? =
-
-A new branch of Machine Learning has recently appeared. It is called '''Deep Learning''' (DL) because the meaning of the innermost learned parameters are harder to interpret given the algorithms complexity. The Deep Learning algorithms are generally built with a series of Neural Networks Machine Learning algorithms stacked onto one another.
-
-
-
 = Machine Learning Tutorial Overview =
 
 For a quick overview on the contents of this tutorial, check out this [https://drive.google.com/file/d/0B_yB2BkywZPUVFI0RjZ3bHRfajQ/view?usp=sharing PPT Presentation].
@@ -104,3 +62,43 @@ For a quick overview on the contents of this tutorial, check out this [https://d
 # [[Speed_Improvements|Speed Improvements]]
 #* [[Pruning|Pruning]]
 
+
+= About this Tutorial =
+
+This is supposed to be a very practical tutorial. Once finished, it should allow you to code and play with these algorithms in a record time. Anyone can edit this wiki's content, but it would be appreciated to keep in mind a few design paradigms:
+* The audience is assumed to have a basic knowledge of ''math'' (''matrix algebra'') and ''programming'' (''Python, C++, Java...''), so basic explanations have to be made.
+* Not everything has to be covered, but it should be linked to ''further reading'' material instead.
+* The outline of every page has to be easily browsable.
+* The different wiki pages have to be linked in a way that different users with different interests should get what they were looking for as fast as possible.
+* Whenever a technical term is used, that might need extra explanation, a link to its Wikipedia page should be provided.
+* This is supposed to be a practical tutorial, so focus should be put into algorithms more than technical terms' definitions.
+* Code snippets should be present for every algorithm.
+
+
+= What is Machine Learning? =
+
+Technological advancements allow us now to create more and more ''Intelligent'' machines. The term ''[http://en.wikipedia.org/wiki/Artificial_intelligence Artificial Intelligence]'' is not used as much because our perception of whether an algorithm is ''intelligent'' or not changes every year. For example, winning a chess game against one of the world's masters was considered intelligent, until a number of computational techniques were developed and IBM's [http://en.wikipedia.org/wiki/Watson_%28computer%29 Watson] was capable of winning Kasparov in 1997, thus beating human performance in a very specific field. In 2008, an upgraded version of ''Watson'' was able to win the [http://en.wikipedia.org/wiki/Jeopardy! Jeopardy] TV game. More recently, [http://en.wikipedia.org/wiki/Deep_learning Deep Learning] techniques have been reported [need link] to outperform humans in [http://en.wikipedia.org/wiki/Outline_of_object_recognition Object Recognition] tasks. Once we understand these techniques, we don't consider them ''intelligent'' anymore, because we know a ''human'' is capable of much more, and these Machine Learning algorithms only work for specific tasks in narrow fields.
+
+[http://en.wikipedia.org/wiki/Machine_learning Machine Learning] (ML) is the technological branch that creates '''computer software programs''' that '''learn from examples'''. The traditional [http://en.wikipedia.org/wiki/Programming_paradigm programming language paradigms] force programmers to anticipate all possible situations the ''algorithm'' is going to face. The more advanced [http://en.wikipedia.org/wiki/Procedural_programming procedural languages] start integrating some ''smarter'' routine/procedue schedulers, allowing programs to '''adapt''' to new situations. Machine Learning techniques additionally allow for an algorithm to '''improve performance''' with experience, like a kid going to school would. [http://en.wikipedia.org/wiki/Data_science Data scientists'] main concern will be if their Machine Learning Algorithm '''generalizes''' properly.
+
+In a very twisted way, ''computational Machine Learning'' labs are analogous to ''microbiology'' labs in the sense that algorithms (or microorganisms) cannot be tested right away, they need to ''grow'' in performance. The serum that ''microbiologists'' feed to their specimens to grow, is analogous to the ''data'' that ''computer scientists'' feed to their ''Machine Learning Algorithms'' to ''learn''. In both cases, patience is needed to wait for the results. Data Scientists will iterate through a few steps:
+# Design
+# Train (Learning)
+# Test (need to re-design?)
+# Deploy (put in production)
+
+'''Data Mining''' will typically deploy a performant algorithm after testing thus doing step 1-2-3 and then deploying/using the algorithm (4), while '''Robotics''' might embody (deploy) the Machine Learning Algorithm and let it learn continuously, which means doing step 1, then putting it into a robot, and then let it do steps 2 and 3. Both technology branches make use of Machine Learning algorithms.
+
+You might have seen how Google or Honda publish their algorithms in scientific publications, and wondered if they were giving away Intellectual Property. They are, but their competitive advantage lies with their '''datasets''', not so much in the ''algorithm''. The same way as going to a good school is important for the future success of a kid, having a ''better'' dataset makes a big difference. The value of a dataset is measured in completeness, so in general terms, the bigger the dataset the better the algorithm will generalize.
+
+Most of the time, we will be having a number of elements common to any learning problem:
+
+* '''Objective''', which is the outcome we expect to get from the model, like ''segmentation'', ''prediction'', etc. It is tightly related with the ''cost function'' or ''error function'' that we want to optimize.
+* '''Model''', or also understood as the overall algorithmic/mathematical ''approach'' that we code.
+* '''Learning''', which is the way the optimized weight values are found.
+
+
+
+= What is Deep Learning? =
+
+A new branch of Machine Learning has recently appeared. It is called '''Deep Learning''' (DL) because the meaning of the innermost learned parameters are harder to interpret given the algorithms complexity. The Deep Learning algorithms are generally built with a series of Neural Networks Machine Learning algorithms stacked onto one another.
