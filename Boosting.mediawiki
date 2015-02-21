@@ -1,0 +1,42 @@
+= Bagging or Bootstrap Aggregating =
+
+This is the simplest way of combining classifiers. It determines different ways to create 'Q' different training sets that are used to train 'Q' ''classifiers'' or ''regressors'', the output of which is finally aggregated (normally with an average or a majority vote). This particular technique generally improves the [http://en.wikipedia.org/wiki/Overfitting overfitting] that the individual ''classifiers'' or ''regressors'' might have.
+
+[[http://images.scholarpedia.org/w/images/8/82/Combining_classifiers2.jpg|caption]]
+
+== Objective ==
+
+We will sample the training set of 'M' examples in 'Q' different ways, creating 'Q' different training sets <math>\overset{q}{X}</math>. We will then feed every 'Q' training set to a different copy of whatever Machine Learning algorithm we are dealing with, and finally aggregate their result.
+
+== Model and Learning ==
+
+The typical way to do it is to randomly sample the given ''training set'' with replacement up to the same number 'M' of samples. For big ''training sets'', every of the 'Q' subsets is estimated to contain around 63% of unique ''examples''.
+
+For ''regressors'', the different outputs can be directly averaged, whereas for categorical ''classifiers'' it is common to take a majority vote.
+
+== Discussion ==
+
+=== Advantages ===
+
+''Bootstrap sampling'' is quite simple to implement.
+
+It generally reduces ''overfitting''.
+
+It can be an alternative to ''cross-validation'', which is specially interesting if the dataset <math>X^{train}</math> is small, meaning 'M' is small.
+
+=== Extensions ===
+
+When doing the aggregation of the 'Q' ML algorithms, we might want to do a ''weighted average'' instead.
+
+We might also want to study the nature of the errors made by the different 'Q' algorithms, and see if a less randomized choice of examples could help with the ensemble performance. The concept behind this extension is that in some cases it would be better to increase the number 'Q' while at the same time reducing their complexity, keeping the overall computational cost constant. Aggregating the opinion of a few experts does not necessarily perform better than aggregating the opinion of a lot of fairly uninformed algorithms.
+
+=== Limitations ===
+
+The complexity of the algorithm increases with 'Q', i.e. <math>O(Q)</math>.
+
+It is not expected to have a leap of performance.
+
+== Further reading ==
+
+* [http://en.wikipedia.org/wiki/Bootstrap_aggregating Bootstrap Aggregating - Wikipedia]
+* [http://www.scholarpedia.org/article/Ensemble_learning Ensemble Learning - Scholarpedia]
