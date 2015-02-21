@@ -8,35 +8,12 @@ For a quick overview on the contents of this tutorial, check out this [https://d
 
 # [[Introduction|Introduction]]
 # [[Regression|Regression]]
-#* [[Linear_Regression|Linear Regression]] (numerical output)
-#* [[Logistic_Regression|Logistic Regression]] (probabilistic output)
-#* [[Perceptron|Perceptron]]
 # [[Classification|Classification]] (categorical output)
-#* [[Nearest_Neighbor_Classifier|Nearest Neighbor Classifier]] (NN)
-#* [[Support_Vector_Machine|Support Vector Machine]] (SVM)
-#* [[Naive_Bayes_Classifier|Naive Bayes Classifier]]
 # [[Ensembling|Ensembling]]
-#* [[Boosting|Boosting]]
-#* [[Bagging|Bagging]]
-#* [[Random_Forests|Random Forests]]
 # [[Convex-Solvers|Convex Solvers]]
-#* [[Gradient_Descent|Gradient Descent]]
-#* [[Genetic_Algorithms|Genetic Algorithms]]
 # [[Unsupervised-Learning|Unsupervised Learning]]
-#* [[k-Means_Clustering|k-Means Clustering]]
-#* [[Self-Organizing_Map|Self-Organizing Map]] (SOM)
-#* [[A-priori_Algorithm|A-priori Algorithm]]
-#* [[FP-Growth|FP-Growth]]
 # [[Dimensionality-Reduction|Dimensionality Reduction]]
-#* [[Principal_Component_Analysis|Principal Component Analysis]] (PCA)
-#* [[Singular_Value_Decomposition|Singular Value Decomposition]] (SVD)
-#* [[Independent_Component_Analysis|Independent Component Analysis]] (ICA)
-#* [[Non-negative_Matrix_Factorization|Non-negative Matrix Factorization]] (NMF)
-#* [[Slow_Feature_Analysis|Slow Feature Analysis]] (SFA)
 # [[Neural_Networks|Neural Networks]]
-#* [[Perceptron|Perceptron]]
-#* [[Neural_Network_Architectures|Neural Network Architectures]]
-#* [[Neural_Network_Learning_Algorithms|Neural Network Learning Algorithms]] (backpropagation, Hebb rule...)
 
 
 '''Deep Learning'''
