@@ -1,0 +1,15 @@
+= F1 Score =
+
+It is useful to be able to compare different classifiers with one single scalar value instead of a curve, which will in turn allow us to optimize our hyper-parameters (like the '' boundary threshold''). The '''F1 Score''' can be understood as a [http://en.wikipedia.org/wiki/Harmonic_mean#Harmonic_mean_of_two_numbers harmonic mean] between ''precision'' and ''recall''.
+
+<math>F_1 = 2 \cdot  \frac{\textrm{precision}\cdot \textrm{recall}}{\textrm{precision}+\textrm{recall}}</math>
+
+In the general case, if we want to make a different ''weighted average'' giving more importance to ''precision'' or ''recall'', we will be talking about the <math>F_{\beta}</math> score:
+
+<math>F_{\beta } = (1+\beta ^2) \cdot  \frac{\textrm{precision}\cdot \textrm{recall}}{\beta ^2\cdot \textrm{precision}+\textrm{recall}}</math>
+
+Where <math>\beta</math> is understood as the importance given to ''recall'' over ''precision''. For example:
+* <math>F_{2}</math> means that we give twice as much importance to ''recall'' than to ''precision''
+* <math>F_{0.5}</math> means that we give twice as much importance to ''precision'' than to ''recall''
+
+[http://en.wikipedia.org/wiki/F1_score F1 Score - Wikipedia]
