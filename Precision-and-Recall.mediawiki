@@ -1,0 +1,27 @@
+= Prescision and Recall - PR Curve =
+
+The '''PR Curve''' is another way to interpret the effect of the ''boundary threshold'' effect on our classifier. It measures the ''usefulness'' and the ''completeness'' of the classification.
+
+[[http://palladian.ws/documentation/393x281xPrecisionRecallSets.png.pagespeed.ic.GyHyAt5t2K.png|caption]]
+
+Let's say that we are designing a new search engine, and we want to test its classifier of ''relevant'' websites given our ''search word''. As depicted in the above image, the search result returns all the documents in the blue circle. Some of them will be useful (TP) and some others will have nothing to do with our search (FP). First of all we want out search engine to be '''precise''':
+
+<math> \textrm{precision} = \frac{TP}{TP+FP} = \frac{TP}{\widehat{P}} </math>
+
+From the above diagram, '''precision''' represents the fraction ''of retrieved documents'' (blue circle) that are really '''useful''' (TP). A low ''precision'' will mean that we will have to browse through a lot of irrelevant search results to finally find what we are looking for; we want to repeat the search by '''excluding''' an unwanted meaning of the ''searched word''. ''Precision'' is only concerned about the websites suggested by the search engine. ''Precision'' is thus a measure of '''usefulness'''.
+
+We also want our search engine to have a high '''recall''':
+
+<math> \textrm{recall} = \frac{TP}{TP+FN} = \frac{TP}{P}} </math>
+
+From the above diagram, '''recall''' represents the fraction of the ''positive examples'' (green ticks) that were '''retrieved''' (TP) by the search. A low ''recall'' will mean that we won't be able have a good overview of all the websites that match our search, we want to refine our search by maybe using a more ''specific'' word. ''Recall'' is only concerned about the relevant websites. ''Recall'' is thus a measure of '''completeness'''.
+
+[[http://ivrgwww.epfl.ch/supplementary_material/RK_CVPR09/Images/prcurve_1000.jpg|caption]]
+
+We can again plot the ''Precision-Pecall'' (PR) Curve by moving the classifier's ''boundary threshold''. Looking at the above graph we see that there is a '''tradeoff between precision and recall''' that has to be met because:
+* Bottom-right: A classifier with <math> \textrm{recall} = 1 </math> (right of the graph) means that we did very well retrieving all the positive examples (very '''complete'''), at the expense of <math> \textrm{precision} = 0.2 </math> (bottom of the graph), which means that nearly all the retrieved documents (80%) are not what we were looking for (pretty '''useless'''). Basically, we just managed to remove 20% of the unwanted examples, and the search query returned a huge amount of documents.
+* Top-left: A classifier with <math> \textrm{precision} = 0.8 </math> (top of the black curve) means that 80% of our retrieved documents are what we were actually looking for (quite '''useful'''), at the expense of <math> \textrm{recall} = 0 </math> (left of the graph), which means that nearly all of the wanted documents remain hidden (very '''incomplete'''). Basically, the search query returned a very small number of documents, only those segmented with high confidence.
+
+As it happens for the ROC Curve, higher curves correspond to better classifiers and the tradeoff between the two parameters will have to be chosen depending on the characteristics of the classifier.
+
+[http://en.wikipedia.org/wiki/Precision_and_recall Precision and Recall - Wikipedia]
