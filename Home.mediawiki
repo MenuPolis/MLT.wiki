@@ -8,7 +8,7 @@ For a quick overview on the contents of this tutorial, check out this [https://d
 
 # [[Introduction|Introduction]]
 # [[Regression|Regression]]
-# [[Classification|Classification]] (categorical output)
+# [[Classification|Classification]]
 # [[Ensembling|Ensembling]]
 # [[Convex-Solvers|Convex Solvers]]
 # [[Unsupervised-Learning|Unsupervised Learning]]
