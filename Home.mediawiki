@@ -4,23 +4,19 @@ For a quick overview on the contents of this tutorial, check out this [https://d
 
 * [[Notation|Notation]]
 
-'''Machine Learning'''
-
-# [[Introduction|Introduction]]
-# [[Regression|Regression]]
-# [[Classification|Classification]]
-# [[Ensembling|Ensembling]]
-# [[Evaluation-Metrics|Evaluation Metrics]]
-# [[Convex-Solvers|Convex Solvers]]
-# [[Unsupervised-Learning|Unsupervised Learning]]
-# [[Dimensionality-Reduction|Dimensionality Reduction]]
-# [[Neural-Networks|Neural Networks]]
-
-
-'''Deep Learning'''
-
-# [[Basic-Neural-Networks|Basic Neural Networks]]
-# [[Multilayer-Neural-Networks|Multilayer Neural Networks]]
+# Machine Learning
+## [[Introduction|Introduction]]
+## [[Regression|Regression]]
+## [[Classification|Classification]]
+## [[Ensembling|Ensembling]]
+## [[Evaluation-Metrics|Evaluation Metrics]]
+## [[Convex-Solvers|Convex Solvers]]
+## [[Unsupervised-Learning|Unsupervised Learning]]
+## [[Dimensionality-Reduction|Dimensionality Reduction]]
+## [[Neural-Networks|Neural Networks]]
+# Deep Learning
+## [[Basic-Neural-Networks|Basic Neural Networks]]
+## [[Multilayer-Neural-Networks|Multilayer Neural Networks]]
 
 
 = Contributor notes =
