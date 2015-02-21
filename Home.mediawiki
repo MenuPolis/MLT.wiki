@@ -13,19 +13,19 @@ For a quick overview on the contents of this tutorial, check out this [https://d
 # [[Convex-Solvers|Convex Solvers]]
 # [[Unsupervised-Learning|Unsupervised Learning]]
 # [[Dimensionality-Reduction|Dimensionality Reduction]]
-# [[Neural_Networks|Neural Networks]]
+# [[Neural-Networks|Neural Networks]]
 
 
 '''Deep Learning Algorithms'''
 
-# [[Basic_Neural_Networks|Basic Neural Networks]]
-# [[Multilayer_Neural_Networks|Multilayer Neural Networks]]
+# [[Basic-Neural-Networks|Basic Neural Networks]]
+# [[Multilayer-Neural-Networks|Multilayer Neural Networks]]
 
 
 '''Common Techniques'''
 
 # [[Evaluation-Metrics|Evaluation Metrics]]
-# [[Speed_Improvements|Speed Improvements]]
+# [[Speed-Improvements|Speed Improvements]]
 
 
 = Contributor notes =
