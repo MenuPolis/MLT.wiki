@@ -19,26 +19,13 @@ For a quick overview on the contents of this tutorial, check out this [https://d
 '''Deep Learning'''
 
 # [[Basic_Neural_Networks|Basic Neural Networks]]
-#* [[Restricted_Boltzmann_Machine|Restricted Boltzmann Machine]]
-#* [[Denoising_Autoencoder|Denoising Autoencoder]]
 # [[Multilayer_Neural_Networks|Multilayer Neural Networks]]
-#* [[Convolutional_Neural_Nerwoks|Convolutional Neural Networks]] (ConvNets)
-#* [[Deep-Belief_Network|Deep-Belief Network]]
-#* [[Deep_Auto-Encoder|Deep Auto-Encoder]]
-#* [[Recursive_Neural_Tensor_Network|Recursive Neural Tensor Network]]
 
 
 '''Common Techniques'''
 
 # [[Evaluation-Metrics|Evaluation Metrics]]
-#* [[Confusion_Matrix|Confusion Matrix]]
-#* [[Accuracy_and_Error_Rate|Accuracy and Error Rate]]
-#* [[ROC_Curve|ROC Curve]]
-#* [[Precision_and_Recall|Precision and Recall]]
-#* [[PR_Curve|PR Curve]]
-#* [[F1_Score|F1 Score]]
 # [[Speed_Improvements|Speed Improvements]]
-#* [[Pruning|Pruning]]
 
 
 = Contributor notes =
