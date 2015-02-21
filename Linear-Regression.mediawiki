@@ -1,4 +1,4 @@
-== Linear Regression ==
+= Linear Regression =
 
 [[http://upload.wikimedia.org/wikipedia/commons/3/3a/Linear_regression.svg|caption]]
 
