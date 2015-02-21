@@ -1,0 +1,34 @@
+= Confusion Matrix =
+
+We are now ready to lay down a first numerical overview of our classification performance, also called '''contingency table'''.
+
+{|
+|-
+| 
+{| class="wikitable" style="border:none; float:left; margin-top:0;"
+!style="background:white; border:none;" colspan="2" rowspan="2"|
+!colspan="3" style="background:none;"| <math>Y</math>
+|-
+!<math>P</math>
+!<math>N</math>
+|-
+!rowspan="3" style="height:6em;"|<math>\widehat{Y}</math></div>
+!<math>\widehat{P}</math>
+|TP
+|FP
+|-
+!<math>\widehat{N}</math>
+|FN
+|TN
+|}
+|-
+
+This will give us a broad overview of how well our classifier is doing. In general we want the 'right guesses' T to be big and the 'mistakes' to be small.
+
+Confusion matrices can also be created for n-classes classifiers:
+
+[[http://i.stack.imgur.com/bgNdN.png|caption]]
+
+The main diagonal will then be the 'right guesses' and the rest will be the different type of 'mistakes'.
+
+[http://en.wikipedia.org/wiki/Confusion_matrix Confusion Matrix - Wikipedia]
