@@ -6,6 +6,7 @@ For a quick overview on the contents of this tutorial, check out this [https://d
 
 '''Machine Learning Algorithms'''
 
+# [[Introduction|Introduction]]
 # [[Regression|Regression]]
 #* [[Linear_Regression|Linear Regression]] (numerical output)
 #* [[Logistic_Regression|Logistic Regression]] (probabilistic output)
@@ -63,7 +64,7 @@ For a quick overview on the contents of this tutorial, check out this [https://d
 #* [[Pruning|Pruning]]
 
 
-= About this Tutorial =
+= Contributor notes =
 
 This is supposed to be a very practical tutorial. Once finished, it should allow you to code and play with these algorithms in a record time. Anyone can edit this wiki's content, but it would be appreciated to keep in mind a few design paradigms:
 * The audience is assumed to have a basic knowledge of ''math'' (''matrix algebra'') and ''programming'' (''Python, C++, Java...''), so basic explanations have to be made.
