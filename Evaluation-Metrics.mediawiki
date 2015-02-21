@@ -1,0 +1,25 @@
+Evaluating the performance of an algorithm is perhaps as important as the choice of the algorithm itself, because it allows you to better understand your data and how well it fits to the learning algorithm of choice.
+
+
+= Problem definition =
+
+Let's say we have a '''binary classifier''' predicting the class ''positive'' (<math>\widehat{P}</math>) or ''negative'' (<math>\widehat{N}</math>) of various examples, and we want to know 'how well' it is doing. Good evaluation practices recommend:
+* To separate the database <math>X</math> in two subsets <math>X_{train}</math> and <math>X_{test}</math>, and avoid [http://en.wikipedia.org/wiki/Overfitting overfitting]. 
+* [http://en.wikipedia.org/wiki/Cross-validation_%28statistics%29 Cross-validate] your classification results with a number of different ''train''-''test'' splits.
+* We will assume that the correct classification of all examples has the same importance.
+
+Our '''objective''' is to compare the relationship between the predicted classes <math>\widehat{Y}</math> and the pre-labeled classification <math>Y</math>. The first step will be to count:
+* Number of '''True Positives (TP)''' (where <math>\widehat{Y}_i = Y_i = positive</math>).
+* Number of '''True Negatives (TN)''' (where <math>\widehat{Y}_i = Y_i = negative</math>).
+* Number of '''False Positives (FP)''' (where <math>\widehat{Y}_i = positive</math> and  <math>Y_i = negative</math>)
+* Number of '''False Negatives (FP)''' (where <math>\widehat{Y}_i = negative</math> and  <math>Y_i = positive</math>)
+
+In a nutshell:
+* TP + TN (or <math>T</math>) are the correctly or ''truly'' classified examples
+* FP + FN (or <math>F</math>) are the mistakes or ''falsely'' classified examples
+* TP + FP (or <math>\widehat{P}</math>) are the examples that have been predicted as ''positive'' by the model
+* TN + FN (or <math>\widehat{N}</math>) are the examples that have been predicted as ''negative'' by the model
+* TP + FN (or <math>P</math>) are the ''positive'' examples
+* FP + TN (or <math>N</math>) are the ''negative'' examples
+
+[http://en.wikipedia.org/wiki/Type_I_and_type_II_errors Type I and Type II Errors - Wikipedia]
