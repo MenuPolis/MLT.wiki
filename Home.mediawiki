@@ -4,28 +4,23 @@ For a quick overview on the contents of this tutorial, check out this [https://d
 
 * [[Notation|Notation]]
 
-'''Machine Learning Algorithms'''
+'''Machine Learning'''
 
 # [[Introduction|Introduction]]
 # [[Regression|Regression]]
 # [[Classification|Classification]]
 # [[Ensembling|Ensembling]]
+# [[Evaluation-Metrics|Evaluation Metrics]]
 # [[Convex-Solvers|Convex Solvers]]
 # [[Unsupervised-Learning|Unsupervised Learning]]
 # [[Dimensionality-Reduction|Dimensionality Reduction]]
 # [[Neural-Networks|Neural Networks]]
 
 
-'''Deep Learning Algorithms'''
+'''Deep Learning'''
 
 # [[Basic-Neural-Networks|Basic Neural Networks]]
 # [[Multilayer-Neural-Networks|Multilayer Neural Networks]]
-
-
-'''Common Techniques'''
-
-# [[Evaluation-Metrics|Evaluation Metrics]]
-# [[Speed-Improvements|Speed Improvements]]
 
 
 = Contributor notes =
