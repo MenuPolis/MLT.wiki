@@ -40,7 +40,7 @@
 ##* [[Perceptron|Perceptron]]
 ##* [[Neural-Network-Architectures|Neural Network Architectures]]
 ##* [[Neural-Network-Learning-Algorithms|Neural Network Learning Algorithms]] (backpropagation, Hebb rule...)
-# Deep Learning Algorithms
+# Deep Learning
 ## [[Basic-Neural-Networks|Basic Neural Networks]]
 ##* [[Restricted-Boltzmann-Machine|Restricted Boltzmann Machine]]
 ##* [[Denoising-Autoencoder|Denoising Autoencoder]]
