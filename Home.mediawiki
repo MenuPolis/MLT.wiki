@@ -5,7 +5,6 @@ For a quick overview on the contents of this tutorial, check out this [https://d
 * [[Notation|Notation]]
 
 # [[Machine-Learning|Machine Learning]]
-## [[Introduction|Introduction]]
 ## [[Regression|Regression]]
 ## [[Classification|Classification]]
 ## [[Ensembling|Ensembling]]
