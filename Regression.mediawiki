@@ -1,5 +1,7 @@
 By '''regression''' we understand the desire of predicting/anticipating the outcome of a situation/episode/example we have observed a number of times in the past (in fact, <math>M_{train}+M_{test}</math> times, see [http://en.wikipedia.org/wiki/Cross-validation_(statistics) cross-validation]). It can be used in a number of cases including time series prediction. The Machine Learning algorithms presented in this section are somewhat simple to implement and generally not very performant. Software packages like Microsoft Excel are prepared to do ''Linear Regression''.
 
+Examples:
+
 * [[Linear-Regression|Linear Regression]]
 * [[Logistic-Regression|Logistic Regression]]
 * [[Perceptron|Perceptron]]
