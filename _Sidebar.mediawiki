@@ -1,7 +1,7 @@
 *[[Home|Home]]
 *[[Notation|Notation]]
 # [[Introduction|Introduction]]
-# Machine Learning
+# [[Machine-Learning|Machine Learning]]
 ## [[Regression|Regression]]
 ##* [[Linear-Regression|Linear Regression]]
 ##* [[Logistic-Regression|Logistic Regression]]
@@ -38,7 +38,7 @@
 ##* [[Perceptron|Perceptron]]
 ##* [[Neural-Network-Architectures|Neural Network Architectures]]
 ##* [[Neural-Network-Learning-Algorithms|Neural Network Learning Algorithms]] (backpropagation, Hebb rule...)
-# Deep Learning
+# [[Deep-Learning|Deep Learning]]
 ## [[Basic-Neural-Networks|Basic Neural Networks]]
 ##* [[Restricted-Boltzmann-Machine|Restricted Boltzmann Machine]]
 ##* [[Denoising-Autoencoder|Denoising Autoencoder]]
