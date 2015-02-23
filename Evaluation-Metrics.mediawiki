@@ -31,3 +31,11 @@ In a nutshell:
 = Further reading =
 
 [http://www.nr.com/CS395T/lectures2008/17-ROCPrecisionRecall.pdf Evaluation Metrics Tutorial]
+
+= Metrics =
+
+* [[Confusion-Matrix|Confusion Matrix]]
+* [[Accuracy-and-Error-Rate|Accuracy and Error Rate]]
+* [[ROC-Curve|ROC Curve]]
+* [[PR-Curve|PR Curve]]
+* [[F1-Score|F1 Score]]
