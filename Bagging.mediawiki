@@ -1,96 +1,42 @@
-= Boosting (AdaBoost) =
+= Bagging or Bootstrap Aggregating =
 
-'''Boosting''' methods are a family of ''ensembling aggregators'' that take weak (or very dumb) classifiers and make a quite robust one. There are a lot of them, but one of the first ones to appear was '''AdaBoost'''.
+This is the simplest way of combining classifiers. It determines different ways to create 'Q' different training sets that are used to train 'Q' ''classifiers'' or ''regressors'', the output of which is finally aggregated (normally with an average or a majority vote). This particular technique generally improves the [http://en.wikipedia.org/wiki/Overfitting overfitting] that the individual ''classifiers'' or ''regressors'' might have.
 
-[[https://alliance.seas.upenn.edu/~cis520/wiki/uploads/Lectures/boosting_toy0.png|caption]]
-
-[[https://alliance.seas.upenn.edu/~cis520/wiki/uploads/Lectures/boosting_toy1.png|caption]]
-
-[[https://alliance.seas.upenn.edu/~cis520/wiki/uploads/Lectures/boosting_toy2.png|caption]]
-
-[[https://alliance.seas.upenn.edu/~cis520/wiki/uploads/Lectures/boosting_toy3.png|caption]]
-
-[[https://alliance.seas.upenn.edu/~cis520/wiki/uploads/Lectures/boosting_final.png|caption]]
+[[http://images.scholarpedia.org/w/images/8/82/Combining_classifiers2.jpg|caption]]
 
 == Objective ==
 
-At any given time T, we are aggregating 'T' binary classifiers <math>h_t(\cdot)</math>, and will obtain a new binary classifier with confidence values, that we will then binarize with a sign(·) function.
+We will sample the training set of 'M' examples in 'Q' different ways, creating 'Q' different training sets <math>\overset{q}{X}</math>. We will then feed every 'Q' training set to a different copy of whatever Machine Learning algorithm we are dealing with, and finally aggregate their result.
 
-<math>\widehat{Y}^{\mathbb{R}(N,O)}</math> taking values <math>\left \{  -1,1\right \}</math>.
+== Model and Learning ==
 
-The main concept of '''AdaBoost''' is to choose 'T' dummy classifiers from a family <math>h_t(\cdot)</math>, and create a weighted average voting. Each classifier will output a numerical value the sign of which will determine the class, and its magnitude will represent the certitude of such classification. The beauty of it is that we can create quite robust classifiers from very ''dummy'', very fast ones.
+The typical way to do it is to randomly sample the given ''training set'' with replacement up to the same number 'M' of samples. For big ''training sets'', every of the 'Q' subsets is estimated to contain around 63% of unique ''examples''.
 
-== Model ==
-
-At any given time 'T', the linear combination of ''weak classifiers'' will look like this:
-
-<math>\widehat{Y}_T = sign(H_T(X)) = sign(\sum_{t<T} \beta_t \cdot h_t(X)) </math>
-
-The trick will be to choose which <math>h_j(\cdot)</math> dummy classifiers to pick (and in which order) and how to come up with the optimal weights <math>\beta_t</math> to combine them.
-
-Note: we will be using subindex 'm' to refer to ''training examples'' <math>X_m</math> and their corresponding supervised output <math>Y_m</math>, the subindex 'j' to refer to the given set of <math>h_j(\cdot)</math> weak classifiers, and the subindex 't' to the order in which we pick each <math>h_t(\cdot)</math> classifier for every given iteration 't'.
-
-== Learning pseudocode ==
-
-AdaBoost "iteratively adds classifiers, each time reweighting the dataset to focus the next classifier on where the current set makes errors" [ [https://alliance.seas.upenn.edu/~cis520/wiki/index.php?n=lectures.boosting UPenn] ]. The iteration will stop when we start overfitting ([http://en.wikipedia.org/wiki/Cross-validation_%28statistics%29 cross-validation]).
-
-'''Step 0 - Initialization'''
-
-Let's define the weights assigned to every training example 'm':
-
-<math>\omega_m=\frac{1}{M}</math>
-
-And initialize:
-
-<math>t = 0</math>
-
-'''Step 1 - Choosing a new weak classifier'''
-
-Given the current weighting of the examples <math>\omega_m</math>, we compute the error <math>\epsilon_j</math> of each remaining weak classifier <math>h_j(\cdot)</math> as:
-
-<math>\epsilon_j =  \underset{m}{\sum} \omega_m \cdot e^{-Y_m \cdot h_j(Xm)}</math>
-
-For every ''training example'' 'm',  the error <math>\epsilon_j</math> will be adding <math>e</math> for those misclassified examples and <math>\frac{1}{e}</math> for the correctly classified, all in a weighted average with <math>\omega_m</math>, that will make previously misclassified examples more important.
-
-From all of the <math>\epsilon_j</math> errors, we will choose the classifier 'j' that leads to less error and will name it <math>h_t(\cdot)</math>.
-
-'''Step 2 - Adding weak classifier <math>h_t(\cdot)</math> to the ensemble'''
-
-We have previously defined the ''ensemble'' raw output (without the final <math>sign(\cdot)</math> function), as:
-
-<math>H_T(X_m) = \underset{t<T}{\sum }\beta_t \cdot h_t(X_m)</math>
-
-Now we just have to add the next dummy classifier <math>h_t(\cdot)</math> by:
-
-<math>H_t(X_m) = H_{t-1}(X_m) + \beta_t \cdot h_t(X_m)</math>
-
-A good choice of <math>\beta_t</math> being:
-
-<math>\beta_t =\frac{1}{2} \cdot log(\frac{1-\epsilon_t}{\epsilon_t})</math>
-
-'''Step 3 - Updating the importance of examples'''
-
-<math>\omega_{m,t+1}=\omega_{m,t} \cdot e^{Y_m \cdot sign(H_t(X_m))}</math>
-
-<math>t = t+1</math>
+For ''regressors'', the different outputs can be directly averaged, whereas for categorical ''classifiers'' it is common to take a majority vote.
 
 == Discussion ==
 
 === Advantages ===
 
-''AdaBoost'' was one of the first successes on proving that very ''weak'' (or ''dummy'') classifiers can be aggregated to create a better classifier, that vastly outperforms the ''dummies''.
+''Bootstrap sampling'' is quite simple to implement.
 
-It is fast to perform thanks to the weakness of the classifiers, their linear aggregation, and the ''feature selection'' done by choosing the most performant ''dummy classifiers''.
+It generally reduces ''overfitting''.
+
+It can be an alternative to ''cross-validation'', which is specially interesting if the dataset <math>X^{train}</math> is small, meaning 'M' is small.
 
 === Extensions ===
 
-There is a great number of [http://en.wikipedia.org/wiki/AdaBoost#Variants variants] out there. Some of them come up with different heuristics for the weights, some others perform some pruning. There is even a variant using Logistic Regression.
+When doing the aggregation of the 'Q' ML algorithms, we might want to do a ''weighted average'' instead.
+
+We might also want to study the nature of the errors made by the different 'Q' algorithms, and see if a less randomized choice of examples could help with the ensemble performance. The concept behind this extension is that in some cases it would be better to increase the number 'Q' while at the same time reducing their complexity, keeping the overall computational cost constant. Aggregating the opinion of a few experts does not necessarily perform better than aggregating the opinion of a lot of fairly uninformed algorithms.
 
 === Limitations ===
 
-The speed of the algorithm comes at a '''generalization''' cost. There is no mathematical framework to analyze the ''overlap'' between ''dummy classifiers'', and the classification gain versus computational complexity plateaus at some point.
+The complexity of the algorithm increases with 'Q', i.e. <math>O(Q)</math>.
+
+It is not expected to have a leap of performance.
 
 == Further reading ==
 
-* [http://en.wikipedia.org/wiki/Boosting_(machine_learning) Boosting - Wikipedia]
-* [http://en.wikipedia.org/wiki/AdaBoost Adaboost - Wikipedia]
+* [http://en.wikipedia.org/wiki/Bootstrap_aggregating Bootstrap Aggregating - Wikipedia]
+* [http://www.scholarpedia.org/article/Ensemble_learning Ensemble Learning - Scholarpedia]
