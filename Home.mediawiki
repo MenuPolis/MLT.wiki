@@ -21,12 +21,19 @@ For a quick overview on the contents of this tutorial, check out this [https://d
 
 = Contributor notes =
 
-This is supposed to be a very practical tutorial. Once finished, it should allow you to code and play with these algorithms in a record time. Anyone can edit this wiki's content, but it would be appreciated to keep in mind a few design paradigms:
-* The audience is assumed to have a basic knowledge of ''math'' (''matrix algebra'') and ''programming'' (''Python, C++, Java...''), so basic explanations have to be made.
-* Not everything has to be covered, but it should be linked to ''further reading'' material instead.
-* The outline of every page has to be easily browsable.
-* The different wiki pages have to be linked in a way that different users with different interests should get what they were looking for as fast as possible.
-* Whenever a technical term is used, that might need extra explanation, a link to its Wikipedia page should be provided.
-* This is supposed to be a practical tutorial, so focus should be put into algorithms more than technical terms' definitions.
-* Code snippets should be present for every algorithm.
+This is an open Wiki. Just sign up for a GitHub account and you will be able to contribute.
+
+This is supposed to be a very practical tutorial. Once finished, it should allow anyone to code and play with these algorithms in a very short period of time.
+
+It would be appreciated, for anyone contributing, to keep in mind a few design criteria:
+* The audience is assumed to have a basic knowledge of ''math'' (''matrix algebra'') and ''programming'' (''Python, C++, Java...''), which means that:
+** A general explanation is always welcome, just enough to get a sense of what follows.
+** If specific technical terms are mentioned, a link to Wikipedia or a reliable source should be provided.
+* The outline of every page has to be easily browsable, to be used as a quick reference guide. Therefore:
+** The structure of every algorithm's explanation has to be similar.
+** High level discussion must be present, so that someone without knowledge of this particular algorithm can browse through and see if it is worth spending time on it.
+* The different wiki pages have to be linked in a way that different users with different interests should get what they were looking for as fast as possible. Imagine the following personas:
+** As described above, someone trying to find the best algorithm for a particular problem, so general discussions are welcome.
+** Someone wanting to code a specific Machine Learning algorithm, so make sure to add code snippets.
+** A student trying to get an overview of Machine Learning or Deep Learning.
 
