@@ -8,6 +8,6 @@ Planes are nowadays controlled by computers, which often fail. What plane manufa
 
 Examples:
 
-##* [[Boosting|Boosting]]
-##* [[Bagging|Bagging]]
-##* [[Random-Forests|Random Forests]]
+* [[Boosting|Boosting]]
+* [[Bagging|Bagging]]
+* [[Random-Forests|Random Forests]]
