@@ -10,7 +10,7 @@ In such a case (where <math>\gamma_c = 0</math>), the supervised output <math>Y_
 
 The following classifiers are commonly used in Deep Learning as the final step of an ''unsupervised'' learning algorithm, as to 'agree' on what is what, sort of 'agreeing' to speak the same language. This last step is thus ''supervised''.
 
-Examples:
+'''Algorithms'''
 
 * [[Nearest-Neighbor-Classifier|Nearest Neighbor Classifier (NN)]]
 * [[Support-Vector-Machine|Support Vector Machine (SVM)]]
