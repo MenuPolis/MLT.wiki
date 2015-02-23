@@ -6,7 +6,7 @@ In ''hedge funds'' are an ''ensemble'' of stock shares. They know that there are
 
 Planes are nowadays controlled by computers, which often fail. What plane manufacturers like Boeing or Airbus do is to set a redundant control system, normally three computers, that are very unlikely to fail at the same time. When one of them disagrees, it is simply ignored. In order to diversify effectively they can use hardware provided by different manufacturers, have the control program built by different programmers, or even place the computers in different places in the plane.
 
-Examples:
+'''Algorithms'''
 
 * [[Boosting|Boosting]]
 * [[Bagging|Bagging]]
