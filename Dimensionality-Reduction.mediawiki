@@ -22,3 +22,11 @@ Once the features are ranked, we remove (or prune) a number of them correspondin
 = Further reading =
 
 [http://en.wikipedia.org/wiki/Dimensionality_reduction Dimensionality Reduction - Wikipedia]
+
+= Algorithms =
+
+* [[Principal-Component-Analysis|Principal Component Analysis (PCA)]]
+* [[Singular-Value-Decomposition|Singular Value Decomposition (SVD)]]
+* [[Independent-Component-Analysis|Independent Component Analysis (ICA)]]
+* [[Non-negative-Matrix-Factorization|Non-negative Matrix Factorization (NMF)]]
+* [[Slow-Feature-Analysis|Slow Feature Analysis (SFA)]]
