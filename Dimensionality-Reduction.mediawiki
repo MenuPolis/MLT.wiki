@@ -1,0 +1,9 @@
+Given a dataset <math>(X|Y)</math>
+
+= Problem definition =
+
+
+
+= Further reading =
+
+[http://en.wikipedia.org/wiki/Dimensionality_reduction Dimensionality Reduction - Wikipedia]
