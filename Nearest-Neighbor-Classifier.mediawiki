@@ -8,9 +8,9 @@ Given a new example <math>X_i^{unseen}</math>, the general concept behind this m
 
 This classifier is categorical, can predict <math>C</math> classes, and gives a priori no information about confidence.
 
-<math>Y ^{\mathbb{R}(N,1)}</math> taking <math>C</math> different categorical values.
+<math>Y \;\;  \epsilon \;\; \mathbb{R}^{N1}</math> taking <math>C</math> different categorical values.
 
-In order to find the nearest ''example'' we want to minimize the distance <math>dist(i,m)</math> between the new example <math>X_{i}^{\mathbb{R}(1,n)}</math> and the <math>m^{th}</math> ''training example'' <math>X_{m}^{train}</math>:
+In order to find the nearest ''example'' we want to minimize the distance <math>dist(i,m)</math> between the new example <math>X_{i} \;\;  \epsilon \;\; \mathbb{R}^{1n}</math> and the <math>m^{th}</math> ''training example'' <math>X_{m}^{train}</math>:
 
 <math>\epsilon = dist(X_{i}^{unseen},X_{m}^{train}) = \sqrt{X_{i} \cdot X_{m}^T}</math>
 
