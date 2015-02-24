@@ -35,4 +35,8 @@ It would be appreciated, for anyone contributing, to keep in mind a few design c
 ** As described above, someone trying to find the best algorithm for a particular problem, so general discussions are welcome.
 ** Someone wanting to code a specific Machine Learning algorithm, so make sure to add code snippets.
 ** A student trying to get an overview of Machine Learning or Deep Learning.
-
+* When going into detail explaining the mathematical equations, keep in mind that:
+** We want to only explain the simplest algorithmic representation.
+** There is no need to dig into the mathematical proof. Instead, an external link should be provided.
+** Whenever possible, use matrix algebra [[Notation|notation]].
+** The reader should be able to implement the algorithm just by looking at the mathematical description, so be precise and try not to leave any detail undescribed.
