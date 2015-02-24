@@ -1,6 +1,6 @@
 = Machine Learning Tutorial Overview =
 
-For a quick overview on the contents of this tutorial, check out this [https://drive.google.com/file/d/0B_yB2BkywZPUVFI0RjZ3bHRfajQ/view?usp=sharing PPT Presentation].
+For a quick overview on the contents of this tutorial, check out this [https://drive.google.com/file/d/0B_yB2BkywZPUaTNjM0ZTNWx6REk/view?usp=sharing PDF Presentation].
 
 * [[Notation|Notation]]
 
