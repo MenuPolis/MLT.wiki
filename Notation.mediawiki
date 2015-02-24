@@ -29,7 +29,7 @@ Their dimension will also have the corresponding ''train'', ''test'' or ''unseen
 
 We will express by <math>(X|Y)</math> the matrix built with both <math>X</math> and <math>Y</math> next to each other, resulting in a matrix of <math>M</math> ''rows'' and <math>N+O</math> ''columns''.
 
-An array <math>X</math> can also be expressed as <math>X ^{\mathbb{R}(M,N)}</math>, since it is a 2D <math>M</math> by <math>N</math> array, which will be useful for describing multi-dimensional arrays.
+An array <math>X</math> can also be expressed as <math>X  \;\;  \epsilon \;\; \mathbb{R}^{M,N}</math>, since it is a 2D <math>M</math> by <math>N</math> array, which will be useful for describing multi-dimensional arrays.
 
 If we want to refer to a specific element of an array:
 * <math>X_{m,n}</math> refers to the <math>m^{th}</math> ''row'' and <math>n^{th}</math> ''column'' of <math>X</math>.
