@@ -1,6 +1,6 @@
-As seen in the image below, PCA explores the example space <math>X</math> to find the '''maximum spread of data''' (variance). This will determine the first ''feature''. Then it collapses the examples into the hyperplane that is orthogonal to the feature vector, where dimension is  <math>N-1</math>, and proceeds again until there are no more dimensions. As a result, we get an ''orthonormal base'' that is ''generative of the original hyperspace''.
+As seen in the image below, PCA explores the example space <math>X</math> to find the '''maximum spread of data''' (variance). This will determine the first ''feature''. Then it collapses the example space into the hyperplane that is orthogonal to the feature vector, where dimension is  <math>N-1</math>, and proceeds again until there are no more dimensions. As a result, we get an ''orthonormal'' base that is ''generative'' of the original hyperspace.
 
-The resulting vectors are ranked from big to small variance, so the '''pruning''' process is then started from the last one found (least variance) and then cutting at some point.
+The resulting vectors are ranked from big to small variance, so the '''pruning''' process is then started from the last one found, the one with least variance.
 
 [[http://upload.wikimedia.org/wikipedia/commons/1/15/GaussianScatterPCA.png|caption]]
 
