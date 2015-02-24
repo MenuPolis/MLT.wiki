@@ -28,7 +28,7 @@ At any given time <math>T</math>, the linear combination of ''weak classifiers''
 
 The trick will be to choose which <math>h_j(\cdot)</math> dummy classifiers to pick (and in which order) and how to come up with the optimal weights <math>\beta_t</math> to combine them.
 
-Note: we will be using subindex <math>m</math> to refer to ''training examples'' <math>X_m</math> and their corresponding supervised output <math>Y_m</math>, the subindex 'j' to refer to the given set of <math>h_j(\cdot)</math> weak classifiers, and the subindex 't' to the order in which we pick each <math>h_t(\cdot)</math> classifier for every given iteration 't'.
+Note: we will be using subindex <math>m</math> to refer to ''training examples'' <math>X_m</math> and their corresponding supervised output <math>Y_m</math>, the subindex <math>j</math> to refer to the given set of <math>h_j(\cdot)</math> weak classifiers, and the subindex <math>t</math> to the order in which we pick each <math>h_t(\cdot)</math> classifier for every given iteration <math>t</math>.
 
 == Learning pseudocode ==
 
