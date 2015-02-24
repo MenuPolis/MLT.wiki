@@ -26,18 +26,14 @@ In most cases, our main objective will be to find <math>\widetilde{X}</math> thr
 <math>\widetilde{X} = X \cdot \alpha</math>
 
 Such that:
-* <math>\widetilde{X}^{\mathbb{R}(M,\widetilde{N})}</math>
+* <math>\widetilde{X} \epsilon \mathbb{R}^{M,\widetilde{N}}</math>
 * <math>X^{\mathbb{R}(M,N)}</math>
 * <math>\alpha^{\mathbb{R}(N,\widetilde{N})}</math>
 * The rows of both <math>X</math> and <math>\widetilde{X}</math> are the <math>M</math> ''examples''.
 * The columns of <math>X</math> and <math>\widetilde{X}</math> represent their ''dimensions/attributes'', of size <math>N</math> and <math>\widetilde{N}</math> respectively.
 * The columns of <math>\alpha</math> are the ''features'', which express what particular linear combination of <math>X_m</math> constitutes the <math>\widetilde{n}^{th}</math> ''feature''.
 
-This can be seen as a [http://en.wikipedia.org/wiki/Change_of_basis change of basis], with the particularity that the two spaces are not the same size, so in order to make the reverse transformation, we will have to calculate the right [http://en.wikipedia.org/wiki/Moore%E2%80%93Penrose_pseudoinverse pseudoinverse], which is done by:
-
-<math>\widetilde{X} \cdot \alpha^T \cdot (\alpha \cdot \alpha^T)^{-1} = X</math>
-
-The inverse can be performed when <math>\alpha</math> has full [http://en.wikipedia.org/wiki/Rank_(linear_algebra) rank].
+This can be seen as a [http://en.wikipedia.org/wiki/Change_of_basis change of basis], with the particularity that the two spaces are not the same size, so the inverse transformation is ill-defined. What we will be reconstructing will be an approximation <math>X</math> of the original <math>X</math>.
 
 = Further reading =
 
