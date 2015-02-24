@@ -12,13 +12,13 @@ We want to be able to determine if an ''example'' <math>X_m</math> belongs to a 
 
 In the example above, the green hyperplane H1 does not correctly separate the two classes, the blue hyperplane H2 separates them well but its distance to the classes is very small (does not generalize well), and the red hyperplane H3 is the optimal linear classifier because it maximizes the distance with the two classes. A SVM will thus find the hyperplane, separating the two classes, that maximizes the distance to the closest ''examples'', called ''support vectors''
 
-Let's define our hyperplane 'i' by every <math>X_{i}^{\mathbb{R}(1,N)}</math> that satisfies:
+Let's define our hyperplane <math>i</math> by every <math>X_{i}^{\mathbb{R}(1,N)}</math> that satisfies:
 
 <math>X_{i} \cdot \beta - \alpha = 0</math>
 
 Being <math>\beta^{\mathbb{R}(N,1)}</math> and <math>\alpha^{\mathbb{R}}</math>.
 
-Then we can also define the boundary limit of 'the margin' area by the twin parallel hyperplanes 'j' and 'k':
+Then we can also define the boundary limit of 'the margin' area by the twin parallel hyperplanes <math>j</math> and <math>k</math>:
 
 * <math>X_{j} \cdot \beta - \alpha = 1</math>
 * <math>X_{k} \cdot \beta - \alpha = -1</math>
