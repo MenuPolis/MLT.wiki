@@ -2,7 +2,7 @@
 
 A '''SVM''' is a binary classifier, we will thus consider:
 
-<math>Y ^{\mathbb{R}(M,C)}</math> taking values <math>\left \{  -1,1\right \}</math>
+<math>Y \;\;  \epsilon \;\; \mathbb{R}^{MC}</math> taking values <math>\left \{  -1,1\right \}</math>
 
 [[http://upload.wikimedia.org/wikipedia/commons/b/b5/Svm_separating_hyperplanes_%28SVG%29.svg|caption]]
 
@@ -12,11 +12,11 @@ We want to be able to determine if an ''example'' <math>X_m</math> belongs to a 
 
 In the example above, the green hyperplane H1 does not correctly separate the two classes, the blue hyperplane H2 separates them well but its distance to the classes is very small (does not generalize well), and the red hyperplane H3 is the optimal linear classifier because it maximizes the distance with the two classes. A SVM will thus find the hyperplane, separating the two classes, that maximizes the distance to the closest ''examples'', called ''support vectors''
 
-Let's define our hyperplane <math>i</math> by every <math>X_{i}^{\mathbb{R}(1,N)}</math> that satisfies:
+Let's define our hyperplane <math>i</math> by every <math>X_{i} \;\;  \epsilon \;\; \mathbb{R}^{1N}</math> that satisfies:
 
 <math>X_{i} \cdot \beta - \alpha = 0</math>
 
-Being <math>\beta^{\mathbb{R}(N,1)}</math> and <math>\alpha^{\mathbb{R}}</math>.
+Being <math>\beta \;\;  \epsilon \;\; \mathbb{R}{N1}</math> and <math>\alpha \;\;  \epsilon \;\; \mathbb{R}}</math>.
 
 Then we can also define the boundary limit of 'the margin' area by the twin parallel hyperplanes <math>j</math> and <math>k</math>:
 
