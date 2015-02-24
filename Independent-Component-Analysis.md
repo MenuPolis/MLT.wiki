@@ -9,3 +9,17 @@
 
 
 = Pseudocode =
+
+
+= Discussion =
+
+== Advantages ==
+
+== Extensions ==
+
+== Limitations ==
+
+
+= Further reading =
+
+
