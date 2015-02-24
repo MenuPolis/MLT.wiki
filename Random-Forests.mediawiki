@@ -36,9 +36,9 @@ Choosing the dimension <math>n</math> to check from is done '''randomly''', whic
 
 '''Step 2 - Creating histograms'''
 
-For every weak classifier <math>h_j(\cdot)</math>, we create the two [http://en.wikipedia.org/wiki/Histogram histograms] out of the two splits that would be created if the weak classifier 'j' was chosen.
+For every weak classifier <math>h_j(\cdot)</math>, we create the two [http://en.wikipedia.org/wiki/Histogram histograms] out of the two splits that would be created if the weak classifier <math>j</math> was chosen.
 
-We then calculate the entropy 'H' of each histogram by using [http://en.wikipedia.org/wiki/Information_theory Shannon's Information Theory]:
+We then calculate the entropy <math>H</math> of each histogram by using [http://en.wikipedia.org/wiki/Information_theory Shannon's Information Theory]:
 
 <math> H_k = E[I(S_k)] = - \sum_c p(c_k) \cdot log(p(c_k)) </math>, being <math>p(c)=\frac{\textrm{# of class 'c' examples}}{\textrm{total # of examples}}</math>
 
