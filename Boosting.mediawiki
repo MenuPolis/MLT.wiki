@@ -14,21 +14,21 @@
 
 == Objective ==
 
-At any given time T, we are aggregating 'T' binary classifiers <math>h_t(\cdot)</math>, and will obtain a new binary classifier with confidence values, that we will then binarize with a sign(·) function.
+At any given time <math>T</math>, we are aggregating <math>T</math> binary classifiers <math>h_t(\cdot)</math>, and will obtain a new binary classifier with confidence values, that we will then binarize with a sign(·) function.
 
 <math>\widehat{Y}^{\mathbb{R}(N,O)}</math> taking values <math>\left \{  -1,1\right \}</math>.
 
-The main concept of '''AdaBoost''' is to choose 'T' dummy classifiers from a family <math>h_t(\cdot)</math>, and create a weighted average voting. Each classifier will output a numerical value the sign of which will determine the class, and its magnitude will represent the certitude of such classification. The beauty of it is that we can create quite robust classifiers from very ''dummy'', very fast ones.
+The main concept of '''AdaBoost''' is to choose <math>T</math> dummy classifiers from a family <math>h_t(\cdot)</math>, and create a weighted average voting. Each classifier will output a numerical value the sign of which will determine the class, and its magnitude will represent the certitude of such classification. The beauty of it is that we can create quite robust classifiers from very ''dummy'', very fast ones.
 
 == Model ==
 
-At any given time 'T', the linear combination of ''weak classifiers'' will look like this:
+At any given time <math>T</math>, the linear combination of ''weak classifiers'' will look like this:
 
 <math>\widehat{Y}_T = sign(H_T(X)) = sign(\sum_{t<T} \beta_t \cdot h_t(X)) </math>
 
 The trick will be to choose which <math>h_j(\cdot)</math> dummy classifiers to pick (and in which order) and how to come up with the optimal weights <math>\beta_t</math> to combine them.
 
-Note: we will be using subindex 'm' to refer to ''training examples'' <math>X_m</math> and their corresponding supervised output <math>Y_m</math>, the subindex 'j' to refer to the given set of <math>h_j(\cdot)</math> weak classifiers, and the subindex 't' to the order in which we pick each <math>h_t(\cdot)</math> classifier for every given iteration 't'.
+Note: we will be using subindex <math>m</math> to refer to ''training examples'' <math>X_m</math> and their corresponding supervised output <math>Y_m</math>, the subindex 'j' to refer to the given set of <math>h_j(\cdot)</math> weak classifiers, and the subindex 't' to the order in which we pick each <math>h_t(\cdot)</math> classifier for every given iteration 't'.
 
 == Learning pseudocode ==
 
@@ -36,7 +36,7 @@ AdaBoost "iteratively adds classifiers, each time reweighting the dataset to foc
 
 '''Step 0 - Initialization'''
 
-Let's define the weights assigned to every training example 'm':
+Let's define the weights assigned to every training example <math>m</math>:
 
 <math>\omega_m=\frac{1}{M}</math>
 
@@ -50,9 +50,9 @@ Given the current weighting of the examples <math>\omega_m</math>, we compute th
 
 <math>\epsilon_j =  \underset{m}{\sum} \omega_m \cdot e^{-Y_m \cdot h_j(Xm)}</math>
 
-For every ''training example'' 'm',  the error <math>\epsilon_j</math> will be adding <math>e</math> for those misclassified examples and <math>\frac{1}{e}</math> for the correctly classified, all in a weighted average with <math>\omega_m</math>, that will make previously misclassified examples more important.
+For every ''training example'' <math>m</math>,  the error <math>\epsilon_j</math> will be adding <math>e</math> for those misclassified examples and <math>\frac{1}{e}</math> for the correctly classified, all in a weighted average with <math>\omega_m</math>, that will make previously misclassified examples more important.
 
-From all of the <math>\epsilon_j</math> errors, we will choose the classifier 'j' that leads to less error and will name it <math>h_t(\cdot)</math>.
+From all of the <math>\epsilon_j</math> errors, we will choose the classifier <math>j</math> that leads to less error and will name it <math>h_t(\cdot)</math>.
 
 '''Step 2 - Adding weak classifier <math>h_t(\cdot)</math> to the ensemble'''
 
