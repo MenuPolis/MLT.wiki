@@ -26,7 +26,7 @@ In most cases, our main objective will be to find <math>\widetilde{X}</math> thr
 <math>\widetilde{X} = X \cdot \alpha</math>
 
 Such that:
-* <math>\widetilde{X} \epsilon \mathbb{R}^{M,\widetilde{N}}</math>
+* <math>\widetilde{X} \epsilon \mathbb{R}^{M x \widetilde{N}}</math>
 * <math>X^{\mathbb{R}(M,N)}</math>
 * <math>\alpha^{\mathbb{R}(N,\widetilde{N})}</math>
 * The rows of both <math>X</math> and <math>\widetilde{X}</math> are the <math>M</math> ''examples''.
