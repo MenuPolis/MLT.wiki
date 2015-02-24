@@ -1,6 +1,6 @@
 = Problem definition =
 
-Given a dataset <math>(X|Y)</math>, and being <math>X</math> an <math>M /cdot N</math> matrix constructed with 'M' examples and 'N' attributes per example, what '''Dimensionality Reduction''' techniques do is find another smaller space of dimension <math>\widetilde{N} < N</math> that preserves as much of the useful information of 'X' as possible. In most cases, this reduction is done at an expense of an information loss, but the benefits or uses of these techniques can result more beneficial nonetheless.
+Given a dataset <math>(X|Y)</math>, and being <math>X</math> an <math>M \cdot N</math> matrix constructed with 'M' examples and 'N' attributes per example, what '''Dimensionality Reduction''' techniques do is find another smaller space of dimension <math>\widetilde{N} < N</math> that preserves as much of the useful information of 'X' as possible. In most cases, this reduction is done at an expense of an information loss, but the benefits or uses of these techniques can result more beneficial nonetheless.
 
 = Motivation =
 
