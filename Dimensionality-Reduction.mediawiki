@@ -35,6 +35,7 @@ Such that:
 
 This can be seen as a [http://en.wikipedia.org/wiki/Change_of_basis change of basis], with the particularity that the two spaces are not the same size, so in order to make the reverse transformation, we will have to calculate the right [http://en.wikipedia.org/wiki/Moore%E2%80%93Penrose_pseudoinverse pseudoinverse]:
 
+
 <math>\widetilde{X} \cdot \alpha^T \cdot (\alpha \cdot \alpha^T)^{-1} = X</math>
 
 The inverse can be performed when <math>\alpha</math> has full [http://en.wikipedia.org/wiki/Rank_(linear_algebra) rank].
