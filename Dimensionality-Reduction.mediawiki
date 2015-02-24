@@ -37,7 +37,7 @@ This can be seen as a [http://en.wikipedia.org/wiki/Change_of_basis change of ba
 
 <math>\widetilde{X} \cdot \alpha^T \cdot (\alpha \cdot \alpha^T)^{-1} = X</math>
 
-The inverse can be performed when <math>\alpha</math> has ''full rank''.
+The inverse can be performed when <math>\alpha</math> has full [http://en.wikipedia.org/wiki/Rank_(linear_algebra) rank].
 
 = Further reading =
 
