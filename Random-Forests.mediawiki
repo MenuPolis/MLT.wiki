@@ -26,7 +26,7 @@ Let's define:
 
 <math>S_k</math> as the subspace of <math>X</math> assigned to each node <math>k</math>.
 
-We will also initialize <math>S_0 = \mathbb{R}^n</math> so the root of the tree <math>k = 0</math> has visibility of all the examples <math>X_m</math>. In practice, the training dataset for every tree will be a '''random''' subset of the original database, which adds diversity to the forest.
+We will also initialize <math>S_0 \;\;  = \;\; \mathbb{R}^N</math> so the root of the tree <math>k = 0</math> has visibility of all the examples <math>X_m</math>. In practice, the training dataset for every tree will be a '''random''' subset of the original database, which adds diversity to the forest.
 
 '''Step 1 - Generating weak classifiers'''
 
