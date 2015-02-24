@@ -19,6 +19,12 @@ A more elaborate subtype of Dimensionality Reduction technique, which is what we
 * For SFA the criteria is speed of change.
 Once the features are ranked, we remove (or prune) a number of them corresponding to the desired accuracy, and this is how we get our new reduced dimension <math>\widetilde{N}</math>.
 
+= Mathematical Framework =
+
+In most cases, our main objective will be to find <math>\widetilde{X}</math> through the dot product:
+
+<math>\widetilde{X}^{\mathbb{R}(M,\widetilde{N})} = X^{\mathbb{R}(M,N)} \cdot {\alpha}^{\mathbb{R}(N,\widetilde{N})}</math>
+
 = Further reading =
 
 [http://en.wikipedia.org/wiki/Dimensionality_reduction Dimensionality Reduction - Wikipedia]
