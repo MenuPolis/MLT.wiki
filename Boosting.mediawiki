@@ -16,7 +16,7 @@
 
 At any given time <math>T</math>, we are aggregating <math>T</math> binary classifiers <math>h_t(\cdot)</math>, and will obtain a new binary classifier with confidence values, that we will then binarize with a sign(·) function.
 
-<math>\widehat{Y}^{\mathbb{R}(N,O)}</math> taking values <math>\left \{  -1,1\right \}</math>.
+<math>\widehat{Y} \;\;  \epsilon \;\; \mathbb{R}^{NO}</math> taking values <math>\left \{  -1,1\right \}</math>.
 
 The main concept of '''AdaBoost''' is to choose <math>T</math> dummy classifiers from a family <math>h_t(\cdot)</math>, and create a weighted average voting. Each classifier will output a numerical value the sign of which will determine the class, and its magnitude will represent the certitude of such classification. The beauty of it is that we can create quite robust classifiers from very ''dummy'', very fast ones.
 
