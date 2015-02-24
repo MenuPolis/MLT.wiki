@@ -6,9 +6,9 @@ Like ''Boosting'', '''Random Forests''' also bring together ''very dummy classif
 
 == Objective ==
 
-We want to create binary decision trees that we will traverse in a depth-first path until we find a leaf. The leafs will inform us about the probability of our new example 'm' belonging to the different ''classes'' 'c'.
+We want to create binary decision trees that we will traverse in a depth-first path until we find a leaf. The leafs will inform us about the probability of our new example <math>m</math> belonging to the different ''classes'' <math>c</math>.
 
-We will create 'Q' different trees and aggregate all their result in an ''ensemble''. The aggregation of trees is thus called a '''forest'''.
+We will create <math>Q</math> different trees and aggregate all their result in an ''ensemble''. The aggregation of trees is thus called a '''forest'''.
 
 Every tree will differ from the rest because they are created at '''random'''. More precisely, there are typically two sources of randomization: one is their ''training dataset'' (like ''bootstrapping'') and the other is a randomized way of generating ''dummy classifiers''.
 
@@ -22,17 +22,17 @@ As the example in the image above tries to depict ([https://www.youtube.com/watc
 
 Let's define:
 
-<math>h_jk(\cdot)</math> as the family of 'J' dummy classifiers generated at node 'k'.
+<math>h_jk(\cdot)</math> as the family of <math>J</math> dummy classifiers generated at node <math>k</math>.
 
-<math>S_k</math> as the subspace of 'X' assigned to each node 'k'.
+<math>S_k</math> as the subspace of <math>X</math> assigned to each node <math>k</math>.
 
 We will also initialize <math>S_0 = \mathbb{R}^n</math> so the root of the tree <math>k = 0</math> has visibility of all the examples <math>X_m</math>. In practice, the training dataset for every tree will be a '''random''' subset of the original database, which adds diversity to the forest.
 
 '''Step 1 - Generating weak classifiers'''
 
-There is a lot of possible weak classifiers we can choose from, and we will try to pick the simplest we can think of. A common choice is to check if an input feature 'n' is greater than a specific threshold <math>\gamma_{jn}</math> or not. An efficient way to pick thresholds, for example, is to take them from the examples in the visible subspace <math>S_k</math>.
+There is a lot of possible weak classifiers we can choose from, and we will try to pick the simplest we can think of. A common choice is to check if an input feature <math>n</math> is greater than a specific threshold <math>\gamma_{jn}</math> or not. An efficient way to pick thresholds, for example, is to take them from the examples in the visible subspace <math>S_k</math>.
 
-Choosing the dimension 'n' to check from is done '''randomly''', which helps adding diversity to the forest.
+Choosing the dimension <math>n</math> to check from is done '''randomly''', which helps adding diversity to the forest.
 
 '''Step 2 - Creating histograms'''
 
@@ -44,9 +44,9 @@ We then calculate the entropy 'H' of each histogram by using [http://en.wikipedi
 
 '''Step 3 - Choosing best information gain'''
 
-We want the ''entropy'' 'H' to decrease as much as possible when we jump from a node to the next, and we can measure each jump in terms of '''information gain''', which will be the difference of entropy between the two nodes.
+We want the ''entropy'' <math>H</math> to decrease as much as possible when we jump from a node to the next, and we can measure each jump in terms of '''information gain''', which will be the difference of entropy between the two nodes.
 
-It could be the case that a split decreases entropy in one side and increases in the other, so we want to make sure that we are gaining anything at all in the binary split. Therefore we will perform a weighted average of the entropy of the two child to compare it to the parent. That will let us create an error score <math>\epsilon_j</math> for classifier 'j' on node 'k', with child 'ka' and 'kb':
+It could be the case that a split decreases entropy in one side and increases in the other, so we want to make sure that we are gaining anything at all in the binary split. Therefore we will perform a weighted average of the entropy of the two child to compare it to the parent. That will let us create an error score <math>\epsilon_j</math> for classifier <math>j</math> on node <math>k</math>, with child <math>ka</math> and <math>kb</math>:
 
 <math> \epsilon_j = H_k - \frac{\textrm{# examples in ka}}{\textrm{# examples in k}} \cdot H_{ka} - \frac{\textrm{# examples in kb}}{\textrm{# examples in k}} \cdot H_{kb} </math>
 
@@ -69,8 +69,8 @@ The final step of the algorithm is, for every given input vector <math>X_m</math
 === Advantages ===
 
 Random forests are very suitable for distributed computing because they make efficient use of memory and computation:
-* Every tree does not need to see all examples 'M', they can load a subset of the database in memory (#1 source of randomness).
-* Weak classifiers look at only one column of the data, so each tree could load only a subset of the available features 'N' (#2 source of randomness)
+* Every tree does not need to see all examples <math>M</math>, they can load a subset of the database in memory (#1 source of randomness).
+* Weak classifiers look at only one column of the data, so each tree could load only a subset of the available features <math>N</math> (#2 source of randomness)
 * Every tree could be learned and computed by a different processor on the cloud, and the information then gathered and averaged by the master.
 
 ''Random trees'' are quite fast, a new example is expected to be classified in <math>O(log(M))</math> time.
