@@ -38,7 +38,7 @@ In the one-dimensional case (where <math>N=1</math> and <math>O=1</math>), we ca
 
 === Extensions ===
 
-The linear model explained above generates a hyperplane that crosses the <math>Y</math> axis origin. In order for us to generalize to the case where <math>Y</math> has a different intercept, it is common to create a new <math>\widetilde{X}=(1|X)</math>, being <math>1 \;\;  \epsilon \;\; \mathbb{R}^{m,1}</math> a ''column'' vector full of ones, and feed it to the model.
+The linear model explained above generates a hyperplane that crosses the <math>Y</math> axis origin. In order for us to generalize to the case where <math>Y</math> has a different intercept, it is common to create a new <math>\widetilde{X}=(1|X)</math>, being <math>1 \;\;  \epsilon \;\; \mathbb{R}^{M,1}</math> a ''column'' vector full of ones, and feed it to the model.
 
 Categorical inputs are not ingested well by a ''linear regressor'', the reason being that it can only ingest numerical values. Changing the labels into numbers does not help either because this column will be understood as a numerical attribute, so the order and proportion you decided your classes' labels to have will influence the results. The common trick is to create as many new variable as classes you have and turn them in 1-0 binary classifiers.
 
