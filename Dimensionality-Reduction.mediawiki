@@ -34,7 +34,7 @@ Such that:
 
 This can be seen as a [http://en.wikipedia.org/wiki/Change_of_basis change of basis], with the particularity that the two spaces are not the same size.
 
-<math>\widetilde{X} \approx X \cdot \alpha^T \cdot (\alpha \cdot \alpha^T)</math>
+<math>\widetilde{X} = (\widetilde{X}\cdot\alpha) \cdot \alpha^T \cdot (\alpha \cdot \alpha^T) = (\widetilde{X}\cdot\alpha) \cdot \alpha^+</math>
 
 = Further reading =
 
