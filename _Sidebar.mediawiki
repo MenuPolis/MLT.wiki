@@ -31,6 +31,7 @@
 ##* [[Perceptron|Perceptron]]
 ##* [[Neural-Network-Architectures|Neural Network Architectures]]
 ##* [[Neural-Network-Learning-Algorithms|Neural Network Learning Algorithms]] (backpropagation, Hebb rule...)
+##* [[Deep-Belief-Network|Deep Belief Network]]
 ## [[Convex-Solvers|Convex Solvers]]
 ##* [[Gradient-Descent|Gradient Descent]]
 ##* [[Genetic-Algorithms|Genetic Algorithms]]
