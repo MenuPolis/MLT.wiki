@@ -1,0 +1,12 @@
+= Discussion =
+
+== Advantages ==
+
+== Extensions ==
+
+== Limitations ==
+
+= Further reading =
+
+* [http://en.wikipedia.org/wiki/Restricted_Boltzmann_machine Restricted Bolzmann Machine - Wikipedia]
+* [http://deeplearning.net/tutorial/rbm.html Restricted Bolzmann Machine - Tutorial and Python code]
