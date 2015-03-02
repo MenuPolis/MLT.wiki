@@ -24,3 +24,4 @@ PCA will not work with data that is not of the same nature. For example,
 = Further reading =
 
 * [http://en.wikipedia.org/wiki/Principal_component_analysis Principal Component Analysis - Wikipedia]
+* [http://sebastianraschka.com/Articles/2014_pca_step_by_step.html PCA Python code]
