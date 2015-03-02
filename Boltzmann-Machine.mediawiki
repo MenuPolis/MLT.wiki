@@ -9,3 +9,4 @@
 = Further reading =
 
 * [http://www.scholarpedia.org/article/Boltzmann_machine Boltzmann Machine - Scholarpedia]
+* [http://www.enterrasolutions.com/media/docs/2013/08/cogscibm.pdf A learning algorithm for Boltzmann Machines - Hinton & Sejnowski paper, 1985
