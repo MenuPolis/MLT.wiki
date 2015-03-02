@@ -31,7 +31,8 @@
 ##* [[Perceptron|Perceptron]]
 ##* [[Neural-Network-Architectures|Neural Network Architectures]]
 ##* [[Neural-Network-Learning-Algorithms|Neural Network Learning Algorithms]] (backpropagation, Hebb rule...)
-##* [[Restricted-Boltzmann-Machine|Restricted Boltzmann Machine (RBM)]]
+##* [[Hopfield-Network|Hopfield Network]]
+##* [[Boltzmann-Machine|Boltzmann Machine (BM)]]
 ## [[Convex-Solvers|Convex Solvers]]
 ##* [[Gradient-Descent|Gradient Descent]]
 ##* [[Genetic-Algorithms|Genetic Algorithms]]
@@ -40,8 +41,7 @@
 ##* [[FP-Growth|FP-Growth]]
 # [[Deep-Learning|Deep Learning]]
 ## [[Basic-Neural-Networks|Basic Neural Networks]]
-##* [[Hopfield-Network|Hopfield Network]]
-##* [[Boltzmann-Machine|Boltzmann Machine (BM)]]
+##* [[Restricted-Boltzmann-Machine|Restricted Boltzmann Machine (RBM)]]
 ##* [[Denoising-Autoencoder|Denoising Autoencoder]]
 ## [[Multilayer-Neural-Networks|Multilayer Neural Networks]]
 ##* [[Convolutional-Neural-Nerwoks|Convolutional Neural Networks]] (ConvNets)
