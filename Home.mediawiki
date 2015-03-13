@@ -17,6 +17,11 @@ For a quick overview on the contents of this tutorial, check out this [https://d
 ## [[Basic-Neural-Networks|Basic Neural Networks]]
 ## [[Multilayer-Neural-Networks|Multilayer Neural Networks]]
 
+= Online courses =
+
+* [https://class.stanford.edu/courses/HumanitiesandScience/StatLearning/Winter2015/about Statistical Learning - Stanford University]
+* [https://www.coursera.org/course/ml Machine Learning - Coursera]
+* [http://work.caltech.edu/telecourse.html Learning from Data - Caltech]
 
 = Contributor notes =
 
