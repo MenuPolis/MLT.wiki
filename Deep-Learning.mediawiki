@@ -1,3 +1,7 @@
 = What is Deep Learning? =
 
 A new branch of Machine Learning has recently appeared. It is called '''Deep Learning''' (DL) because the meaning of the innermost learned parameters are harder to interpret given the algorithms complexity. The Deep Learning algorithms are generally built with a series of Neural Networks Machine Learning algorithms stacked onto one another.
+
+= Further reading =
+
+[http://www.deeplearning.net/tutorial/ Deep Learning Tutorial]
