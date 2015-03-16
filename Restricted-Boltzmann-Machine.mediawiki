@@ -10,3 +10,4 @@
 
 * [http://en.wikipedia.org/wiki/Restricted_Boltzmann_machine Restricted Bolzmann Machine - Wikipedia]
 * [http://deeplearning.net/tutorial/rbm.html Restricted Bolzmann Machine - Tutorial and Python code]
+* [http://blog.echen.me/2011/07/18/introduction-to-restricted-boltzmann-machines/ Introduction to Restricted Boltzmann Machine - A very simple and concise explanation]
